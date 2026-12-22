@@ -1,4 +1,4 @@
-import { aiPractices, technologies } from "../utils/constants";
+import { aiPractices, kaliUiCaseStudy, technologies } from "../utils/constants";
 import { SectionHeader } from "./common/SectionHeader";
 import SectionHoc from "./common/SectionHoc";
 
@@ -36,6 +36,26 @@ const Tech = () => {
           <ul className="mt-4 list-disc space-y-3 pl-5 text-[16px] leading-7 text-white/90 marker:text-[#915eff]">
             {aiPractices.map((practice) => (
               <li key={practice}>{practice}</li>
+            ))}
+          </ul>
+        </div>
+      </div>
+      <div className="card-border card-wave mt-8 w-full max-w-3xl rounded-xl p-2">
+        <div className="rounded-xl bg-tertiary p-6 sm:p-8">
+          <h3 className="text-[22px] font-bold text-white">
+            {kaliUiCaseStudy.title}
+          </h3>
+          <p className="mt-4 text-[16px] leading-7 text-white/90">
+            {kaliUiCaseStudy.intro}
+          </p>
+          <ul className="mt-4 list-disc space-y-3 pl-5 text-[16px] leading-7 text-white/90 marker:text-[#915eff]">
+            {kaliUiCaseStudy.points.map((point) => (
+              <li key={point.title}>
+                <strong className="font-semibold text-white">
+                  {point.title}:
+                </strong>{" "}
+                {point.description}
+              </li>
             ))}
           </ul>
         </div>

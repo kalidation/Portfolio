@@ -103,6 +103,48 @@ export const aiPractices = [
   "Shipping an AI MCP server with the HelloKit UI design system.",
 ];
 
+type CaseStudyPoint = {
+  title: string;
+  description: string;
+};
+
+export const kaliUiCaseStudy: {
+  title: string;
+  intro: string;
+  points: CaseStudyPoint[];
+} = {
+  title: "Case study: Kali-UI, a design system built with Claude",
+  intro:
+    "I built my personal React design system with Claude Code. I make the design decisions, Claude proposes and implements, and every step is checked.",
+  points: [
+    {
+      title: "Mock first",
+      description:
+        "each component is designed and specified in a mock, then coded, tested and reviewed. 25+ accessible components so far.",
+    },
+    {
+      title: "Custom skills and rules",
+      description:
+        "my own Claude skills cover the mock, the code, the review and the project board, so each session follows the same method.",
+    },
+    {
+      title: "Guardrails",
+      description:
+        "changes go through pull requests with automated checks, and a hook stops Claude from pushing to the main branch.",
+    },
+    {
+      title: "Automated sync",
+      description:
+        "merging a pull request starts an agent that updates the design system's documentation in Claude.",
+    },
+    {
+      title: "Scheduled agent",
+      description:
+        "every Monday, an agent updates the dependencies, opens a pull request and sends me a report.",
+    },
+  ],
+};
+
 type Technolgy = {
   name: string;
   icon: string;
